@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.py[cod]
+build/
+dist/
+vosk-model-*/
+*.log
+app.pid
+app.lock

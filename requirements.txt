@@ -1,0 +1,13 @@
+comtypes==1.5.0
+customtkinter==6.0.0
+infi.systray==0.1.12
+# infi.systray uses the legacy pkg_resources namespace loader.
+setuptools==80.9.0
+Pillow==12.3.0
+psutil==7.2.2
+pycaw==20260927
+requests==2.34.2
+sounddevice==0.5.6
+uiautomation==2.0.29
+vosk==0.3.45
+winrt-Windows.Media.Control==4!10.0.28000.2957
