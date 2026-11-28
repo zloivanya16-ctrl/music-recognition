@@ -21,6 +21,14 @@
 
 Микрофон можно выключить из окна или из меню значка. Распознавание речи и основные медиакоманды работают локально. Журнал команд сохраняется в %LOCALAPPDATA%\MusicRecognition. Функции поиска в музыкальных сервисах используют интернет.
 
+## Исходный код
+
+- [app.py](app.py) — распознавание команд и управление медиасессиями Windows.
+- [desktop.py](desktop.py) — окно приложения и управление из области уведомлений.
+- [MusicRecognition.spec](MusicRecognition.spec) — сборка переносимого файла MusicRecognition.exe.
+
+[Скачать исходники версии 1.0.0 в ZIP](https://github.com/zloivanya16-ctrl/music-recognition/archive/refs/tags/v1.0.0.zip)
+
 ## Сборка из исходников
 
 Нужны Windows x64 и Python 3.12. Скачай [русскую модель Vosk](https://alphacephei.com/vosk/models/vosk-model-small-ru-0.22.zip) и распакуй папку `vosk-model-small-ru-0.22` рядом с `app.py`.
